@@ -1,8 +1,8 @@
-import React, { useEffect, useRef, useState } from "react";
-import { TiLocationArrow } from "react-icons/ti";
 import Button from "./Button";
-import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
+import { useEffect, useRef, useState } from "react";
+import { useGSAP } from "@gsap/react";
+import { TiLocationArrow } from "react-icons/ti";
 import { ScrollTrigger } from "gsap/all";
 
 gsap.registerPlugin(ScrollTrigger);
